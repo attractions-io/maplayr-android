@@ -21,7 +21,7 @@
 
 ### Initial Setup
 
-To get started with MapLayr for Android follow the [initial setup guide](https://attractions-io.github.io/maplayr-android/usage/initial_setup/) in our documentation. It covers how to configure a Github Access Token to add the SDK to your project using Gradle.
+To get started with MapLayr for Android follow the [initial setup guide](https://attractions-io.github.io/maplayr-android/usage/initial_setup/) in our documentation. It covers how to add the SDK to your project using Gradle.
 
 ### Documentation
 
@@ -29,7 +29,7 @@ Full usage instructions are available in the [MapLayr for Android documentation]
 
 ### Sample Code
 
-MapLayr comes with a sample application you can use to see how it works. To run it, you’ll need [a demo API key](https://share.hsforms.com/1ssbOsCdIRcW2iv4tDX6iVg2z3bi). Once you have obtained an API key clone this repository and then follow the installation instructions to add your Github Access Token and API key to the sample application.
+MapLayr comes with a sample application you can use to see how it works. To run it, you’ll need [a demo API key](https://share.hsforms.com/1ssbOsCdIRcW2iv4tDX6iVg2z3bi). Once you have obtained an API key clone this repository and then follow the installation instructions to add your API key to the sample application.
 
 ## Support
 

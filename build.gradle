@@ -7,15 +7,11 @@ buildscript {
         }
 
         maven {
-            url = "https://maven.pkg.github.com/attractions-io/maplayr-android"
-//            credentials {
-//                username "GitHub username here"
-//                password "Github token with packages read access here"
-//            }
+            url = "https://cdn.attractions.io/frameworks/maplayr-android"
         }
     }
     dependencies {
-        classpath 'io.attractions:maplayr-plugin:0.0.131'
+        classpath 'io.attractions:maplayr-plugin:0.0.132'
         classpath 'com.android.tools.build:gradle:8.13.2'
         classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:2.0.0'
     }

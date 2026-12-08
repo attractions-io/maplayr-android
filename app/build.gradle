@@ -8,11 +8,7 @@ repositories {
     maven { url 'https://maven.google.com' }
 
     maven {
-        url = "https://maven.pkg.github.com/attractions-io/maplayr-android"
-//            credentials {
-//                username "GitHub username here"
-//                password "Github token with packages read access here"
-//            }
+        url = "https://cdn.attractions.io/frameworks/maplayr-android"
     }
 }
 
@@ -80,6 +76,6 @@ dependencies {
     implementation 'androidx.activity:activity-ktx:1.8.2'
 
     // Attractions.io MapView
-    implementation "io.attractions:maplayr:0.0.131"
-    implementation "io.attractions:positioning-google:0.0.131"
+    implementation "io.attractions:maplayr:0.0.132"
+    implementation "io.attractions:positioning-google:0.0.132"
 }
