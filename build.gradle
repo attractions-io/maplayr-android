@@ -11,7 +11,7 @@ buildscript {
         }
     }
     dependencies {
-        classpath 'io.attractions:maplayr-plugin:0.0.132'
+        classpath 'io.attractions:maplayr-plugin:0.0.133'
         classpath 'com.android.tools.build:gradle:8.13.2'
         classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:2.0.0'
     }

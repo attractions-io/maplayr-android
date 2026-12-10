@@ -76,6 +76,6 @@ dependencies {
     implementation 'androidx.activity:activity-ktx:1.8.2'
 
     // Attractions.io MapView
-    implementation "io.attractions:maplayr:0.0.132"
-    implementation "io.attractions:positioning-google:0.0.132"
+    implementation "io.attractions:maplayr:0.0.133"
+    implementation "io.attractions:positioning-google:0.0.133"
 }
