@@ -697,6 +697,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#00134" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        [0.0.134]
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#00133" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1289,6 +1300,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#00134" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        [0.0.134]
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#00133" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1861,8 +1883,13 @@
 <h1 id="changelog">Changelog</h1>
 <p>All notable changes to MapLayr for Android are documented in this file.</p>
 <p>The format is based on <a href="https://keepachangelog.com/en/1.1.0/">Keep a Changelog</a>, and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semantic Versioning</a>.</p>
-<h2 id="00133">[0.0.133]</h2>
+<h2 id="00134">[0.0.134]</h2>
 <h3 id="changed">Changed</h3>
+<ul>
+<li>No changes to the SDK itself: this release only changes how MapLayr for Android is built and released.</li>
+</ul>
+<h2 id="00133">[0.0.133]</h2>
+<h3 id="changed_1">Changed</h3>
 <ul>
 <li>No changes to the SDK itself: this release only changes how MapLayr for Android is built and released.</li>
 </ul>
@@ -1871,7 +1898,7 @@
 <ul>
 <li>3D models can now have levels of detail in the map bundle. The map draws the level of detail that suits the zoom.</li>
 </ul>
-<h3 id="changed_1">Changed</h3>
+<h3 id="changed_2">Changed</h3>
 <ul>
 <li>MapLayr is published to the Maven repository at <code>https://cdn.attractions.io/frameworks/maplayr-android</code> instead of GitHub Packages, so a build no longer needs a GitHub token. Replace the <code>maven.pkg.github.com</code> repository in your Gradle settings with this URL and remove its credentials.</li>
 <li>The <code>MapView.parentScrollView</code> property is now typed as <code>ViewParent</code> rather than <code>ScrollView</code>, so any scrolling parent — including a <code>NestedScrollView</code> — can be provided to ensure map gestures work correctly when the map view is nested inside it.</li>
@@ -1891,7 +1918,7 @@
 <li>Added <code>CameraTarget.Route</code> and <code>MapView.moveCamera(route:)</code>, which fit the camera to a route.</li>
 <li>Added <code>MapView.addShape</code> and <code>MapView.removeShape</code>.</li>
 </ul>
-<h3 id="changed_2">Changed</h3>
+<h3 id="changed_3">Changed</h3>
 <ul>
 <li><code>Shape.path</code> is now a <code>LiveData&lt;Path?&gt;</code>, which the shape follows as it changes.</li>
 <li><code>Map.Managed.downloadResultLiveData</code> has been renamed to <code>downloadResult</code>, and <code>MapView.cameraTargetLiveData</code> to <code>cameraTarget</code>.</li>
@@ -1918,7 +1945,7 @@
 <ul>
 <li>Maps can now display 3D models included in the map bundle.</li>
 </ul>
-<h3 id="changed_3">Changed</h3>
+<h3 id="changed_4">Changed</h3>
 <ul>
 <li>MapLayr now requires OpenGL ES 3.0.</li>
 <li>Improved routing performance.</li>
@@ -1936,7 +1963,7 @@
 <ul>
 <li>Fixed the default journey route stroke colour being fully transparent, causing the route to be invisible.</li>
 </ul>
-<h3 id="changed_4">Changed</h3>
+<h3 id="changed_5">Changed</h3>
 <ul>
 <li>The type that parameterises the <code>CoordinateAnnotationLayer</code> must be non-null.</li>
 </ul>
@@ -1946,7 +1973,7 @@
 <li>Fixed a crash that could occur when the user interacted with the <code>MapView</code> whilst the <code>Map</code> was downloading.</li>
 </ul>
 <h2 id="00114">[0.0.114]</h2>
-<h3 id="changed_5">Changed</h3>
+<h3 id="changed_6">Changed</h3>
 <ul>
 <li>Improvements to the beacon based indoor positioning algorithm.</li>
 </ul>
@@ -1961,14 +1988,14 @@
 <li>Added <code>PositionAndHeadingLocationId</code> which accepts a <code>LocationId</code> used for positioning the user and another for orienting the user.</li>
 <li>Added <code>InterceptingLocationId</code> which accepts a <code>LocationId</code> and interceptor function for modifying the <code>LocationResponse</code> of the <code>LocationId</code> input provided.</li>
 </ul>
-<h3 id="changed_6">Changed</h3>
+<h3 id="changed_7">Changed</h3>
 <ul>
 <li>Improvements to the beacon based indoor positioning algorithm.</li>
 <li>The <code>MapPoint</code> class has moved from the package <code>io.attractions.maplayr.model.coordinate</code> to package <code>io.attractions.positioning.model.coordinate.mappoint</code>.</li>
 <li>The <code>MapProjection</code> class has moved from the package <code>io.attractions.maplayr.model.coordinate.projection</code> to package <code>io.attractions.positioning.model.coordinate.projection</code>.</li>
 </ul>
 <h2 id="00109">[0.0.109]</h2>
-<h3 id="changed_7">Changed</h3>
+<h3 id="changed_8">Changed</h3>
 <ul>
 <li>The default camera elevation has been adjusted so that the entire map bounds are now visible.</li>
 </ul>
@@ -1996,7 +2023,7 @@
 <li>Improved the camera unlocking mechanism in multi-level map scenarios.</li>
 </ul>
 <h2 id="00104">[0.0.104]</h2>
-<h3 id="changed_8">Changed</h3>
+<h3 id="changed_9">Changed</h3>
 <ul>
 <li>Improvements to the beacon based indoor positioning algorithm.</li>
 </ul>
@@ -2026,7 +2053,7 @@
 <li>Fix for incorrect visibility of annotations when changing the displayed level of a building.</li>
 </ul>
 <h2 id="0092">[0.0.92]</h2>
-<h3 id="changed_9">Changed</h3>
+<h3 id="changed_10">Changed</h3>
 <ul>
 <li>The <code>showLevel</code> function on a <code>MapView</code> now accepts a <code>levelId: LevelId</code> parameter as opposed to <code>building: Building</code> and <code>level: Level</code> parameters.</li>
 <li>The <code>DestinationProvider</code> class now accepts a <code>levelId: LevelId?</code> parameter instead of a <code>levelId: Level?</code> parameter. The default value of this parameter is still <code>null</code> to signify the default terrain.</li>
@@ -2050,7 +2077,7 @@
 <li>Fix for delay in applying <code>ColorTransformationMode</code> and <code>LightsMode</code></li>
 </ul>
 <h2 id="0086">[0.0.86]</h2>
-<h3 id="changed_10">Changed</h3>
+<h3 id="changed_11">Changed</h3>
 <ul>
 <li>The <code>idString</code> parameter in the <code>Map.managed</code> function has been renamed to <code>mapId</code>.</li>
 </ul>
